@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Vector DB
+chroma_db/
+qdrant_data/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+
+# OS
+.DS_Store
