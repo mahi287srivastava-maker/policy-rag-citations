@@ -1,4 +1,10 @@
+import os
+from dotenv import load_dotenv
+from google import genai
+import chromadb
+
 # 1. Load secrets from .env and connect to Gemini
+
 load_dotenv()
 client = genai.Client()  # Automatically picks up GEMINI_API_KEY
 
